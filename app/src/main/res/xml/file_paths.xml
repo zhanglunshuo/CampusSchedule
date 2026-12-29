@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  分享课表图片用的 FileProvider 路径白名单。
+  只暴露缓存目录下的 schedule_images 子目录，避免把整个 cache 暴露出去。
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="schedule_images" path="schedule_images/" />
+</paths>

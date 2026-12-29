@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#4C9A82</color>
+    <!-- 吉祥物图标底板：奶油浅绿，角色在浅底上更醒目 -->
+    <color name="ic_launcher_bg_cream">#F6F9F6</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">校园课表</string>
+    <string name="widget_today_label">今日课表</string>
+    <string name="widget_today_desc">在桌面查看今天有哪些课，点一下直接打开课表</string>
+</resources>

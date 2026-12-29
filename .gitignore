@@ -1,0 +1,24 @@
+# 签名口令配置（含 storePassword / keyPassword / keyAlias），禁止入库
+key.properties
+app/key.properties
+*.jks
+*.keystore
+
+# 本地配置
+local.properties
+.gradle/
+build/
+app/build/
+app/release/
+.kotlin/
+*.iml
+.idea/
+
+# 构建产物与调试截图
+*.apk
+_*.png
+ui.xml
+
+# 系统杂项
+.DS_Store
+Thumbs.db
