@@ -151,7 +151,7 @@ $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 # 产物：app\build\outputs\apk\release\app-release.apk
 ```
 
-也可以直接点 Android Studio 的 Run，或使用 GitHub Actions 的 `Build Android APK` 工作流（手动触发 / push 自动构建 debug APK 并上传 artifact）。
+也可以直接点 Android Studio 的 Run；如需 GitHub Actions 自动构建，可把 `docs/build-apk.yml.example` 复制为 `.github/workflows/build-apk.yml`（已改为使用仓库 Gradle Wrapper 构建 debug APK 并上传 artifact）。
 
 ---
 
